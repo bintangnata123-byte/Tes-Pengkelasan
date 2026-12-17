@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Tes Bakat Skolastik (TBS) - Persiapan UTBK/SNBT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+    <!-- ==================== HALAMAN 1: REGISTRASI & INSTRUKSI ==================== -->
+    <div id="landing-screen" class="flex-grow flex items-center justify-center p-4 sm:p-6 lg:p-8">
+        <div class="max-w-4xl w-full bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+            <!-- Header Banner -->
+            <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 px-6 py-8 sm:px-10 sm:py-10 text-white relative overflow-hidden">
+                <div class="relative z-10">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-400/30 text-indigo-200 text-xs font-semibold tracking-wide uppercase mb-4">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Asesmen Diagnostik & Pemetaan Kelas UTBK/SNBT
+                    </div>
+                    <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+                        Tes Bakat Skolastik (TBS)
+                    </h1>
+                    <p class="mt-2 text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+                        Instrumen pemetaan kapasitas kognitif dan kesiapan penalaran akademik 4 dimensi untuk penempatan kelas persiapan UTBK/SNBT secara akurat.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Content Body -->
+            <div class="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Left: Test Structure -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div>
+                        <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                            Struktur & Komposisi Ujian
+                        </h2>
+                        <p class="text-sm text-slate-500 mt-1">Total 100 soal pilihan ganda dengan batas waktu pengerjaan terpadu selama 100 menit.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-200/80">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-xs font-bold uppercase tracking-wider text-rose-700">Subtes 1 • No. 1–25</span>
+                                <span class="text-xs font-semibold bg-rose-100 text-rose-800 px-2 py-0.5 rounded-lg">25 Soal</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-sm">Kapasitas Kognitif</h3>
+                            <p class="text-xs text-slate-600 mt-1">Analogi verbal, pemahaman bacaan singkat, relasi konsep & pemrosesan informasi.</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Subtes 2 • No. 26–50</span>
+                                <span class="text-xs font-semibold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-lg">25 Soal</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-sm">Numerik</h3>
+                            <p class="text-xs text-slate-600 mt-1">Deret bilangan, aritmetika, aljabar dasar, perbandingan kuantitatif & data.</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-yellow-50/80 border border-yellow-200/90">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-xs font-bold uppercase tracking-wider text-yellow-700">Subtes 3 • No. 51–75</span>
+                                <span class="text-xs font-semibold bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded-lg">25 Soal</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-sm">Analytical & Logical Reasoning</h3>
+                            <p class="text-xs text-slate-600 mt-1">Silogisme, deduksi/induksi, logika analitik syarat urutan & pemecahan masalah.</p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-teal-50/70 border border-teal-200/80">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Subtes 4 • No. 76–100</span>
+                                <span class="text-xs font-semibold bg-teal-100 text-teal-800 px-2 py-0.5 rounded-lg">25 Soal</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-sm">Bahasa Inggris</h3>
+                            <p class="text-xs text-slate-600 mt-1">Reading comprehension, main idea, inference, vocabulary in context & grammar.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80 text-xs text-slate-600 space-y-1.5">
+                        <div class="font-semibold text-slate-800 flex items-center gap-1.5">
+                            <svg class="w-4 h-4 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            Ketentuan Pengerjaan:
+                        </div>
+                        <ul class="list-disc list-inside space-y-1 pl-1">
+                            <li>Waktu berjalan mundur otomatis dari <strong>100:00</strong> dan sistem mengumpulkan jawaban otomatis jika waktu habis.</li>
+                            <li>Tidak ada pengurangan nilai untuk jawaban salah (sistem skor benar = +1).</li>
+                            <li>Anda bebas berpindah antar nomor maupun antar subtes selama waktu masih tersedia.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right: Registration Form -->
+                <div class="lg:col-span-5 flex flex-col justify-between bg-slate-50/80 p-6 rounded-2xl border border-slate-200">
+                    <form id="start-form" class="space-y-4">
+                        <div>
+                            <h2 class="text-lg font-bold text-slate-900">Identitas Peserta</h2>
+                            <p class="text-xs text-slate-500 mt-0.5">Lengkapi data diri untuk laporan diagnostik pengkelasan.</p>
+                        </div>
+
+                        <div>
+                            <label for="student-name" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Nama Lengkap Siswa <span class="text-rose-500">*</span></label>
+                            <input type="text" id="student-name" required placeholder="Contoh: Raka Aditya Pratama"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+                        </div>
+
+                        <div>
+                            <label for="student-school" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Asal Sekolah / Kelas <span class="text-rose-500">*</span></label>
+                            <input type="text" id="student-school" required placeholder="Contoh: SMAN 3 Bandung / XII IPA 2"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+                        </div>
+
+                        <div>
+                            <label for="student-target" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Target Jurusan / PTN (Opsional)</label>
+                            <input type="text" id="student-target" placeholder="Contoh: Teknik Informatika - ITB"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+                        </div>
+
+                        <div>
+                            <label for="student-token" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Token Akses Tes <span class="text-rose-500">*</span></label>
+                            <input type="text" id="student-token" required autocomplete="off" placeholder="Masukkan token dari pengawas"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 font-mono uppercase tracking-wider text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+                            <p class="text-[11px] text-slate-500 mt-1">Hanya siswa yang memiliki token valid yang dapat memulai tes.</p>
+                        </div>
+
+                        <div id="form-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium">
+                            Mohon isi Nama Lengkap, Asal Sekolah/Kelas, dan Token Akses terlebih dahulu.
+                        </div>
+
+                        <div class="pt-2">
+                            <button type="submit"
+                                class="w-full py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-bold text-sm shadow-lg shadow-indigo-600/20 transition flex items-center justify-center gap-2 cursor-pointer">
+                                <span>Mulai Tes Sekarang</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+                        <span>100 Soal • 4 Subtes</span>
+                        <span class="font-semibold text-slate-700">Durasi: 100 Menit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== HALAMAN 2: ANTARMUKA PENGERJAAN TES (CBT MODE) ==================== -->
+    <div id="exam-screen" class="hidden flex-col min-h-screen">
+        <!-- Sticky Top Bar -->
+        <header class="sticky top-0 z-30 bg-white border-b border-slate-200 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+                <!-- Student Info -->
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white font-bold flex items-center justify-center text-sm shrink-0">
+                        TBS
+                    </div>
+                    <div class="truncate">
+                        <div id="header-student-name" class="font-bold text-slate-900 text-sm truncate">Nama Siswa</div>
+                        <div id="header-student-school" class="text-xs text-slate-500 truncate">Asal Sekolah</div>
+                    </div>
+                </div>
+
+                <!-- Subtest Quick Tabs (Desktop) -->
+                <div class="hidden lg:flex items-center bg-slate-100 p-1 rounded-xl gap-1">
+                    <button onclick="jumpToSubtest(0)" id="tab-sub-0" class="sub-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer">1. Kognitif (1-25)</button>
+                    <button onclick="jumpToSubtest(1)" id="tab-sub-1" class="sub-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer">2. Numerik (26-50)</button>
+                    <button onclick="jumpToSubtest(2)" id="tab-sub-2" class="sub-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer">3. Analitis (51-75)</button>
+                    <button onclick="jumpToSubtest(3)" id="tab-sub-3" class="sub-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer">4. B. Inggris (76-100)</button>
+                </div>
+
+                <!-- Timer, Auto-save & Actions -->
+                <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                    <span id="autosave-badge" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-semibold" title="Progres tersimpan otomatis di browser">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                        Tersimpan
+                    </span>
+
+                    <div id="timer-box" class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900 text-white font-mono font-bold text-sm sm:text-base shadow-sm transition-colors">
+                        <svg class="w-4 h-4 text-indigo-400" id="timer-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span id="timer-display">100:00</span>
+                    </div>
+
+                    <button onclick="openResetModal()" title="Ulangi Tes dari Awal" class="px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-rose-50 hover:border-rose-300 hover:text-rose-700 text-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer">
+                        Reset
+                    </button>
+
+                    <button onclick="openSubmitModal()" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+                        Selesai
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Subtest Tabs -->
+            <div class="lg:hidden flex overflow-x-auto bg-slate-50 border-t border-slate-200 px-3 py-1.5 gap-1.5 no-scrollbar">
+                <button onclick="jumpToSubtest(0)" id="mtab-sub-0" class="msub-tab shrink-0 px-3 py-1 rounded-lg text-xs font-semibold transition">1. Kognitif</button>
+                <button onclick="jumpToSubtest(1)" id="mtab-sub-1" class="msub-tab shrink-0 px-3 py-1 rounded-lg text-xs font-semibold transition">2. Numerik</button>
+                <button onclick="jumpToSubtest(2)" id="mtab-sub-2" class="msub-tab shrink-0 px-3 py-1 rounded-lg text-xs font-semibold transition">3. Analitis</button>
+                <button onclick="jumpToSubtest(3)" id="mtab-sub-3" class="msub-tab shrink-0 px-3 py-1 rounded-lg text-xs font-semibold transition">4. B. Inggris</button>
+            </div>
+        </header>
+
+        <!-- Main CBT Workspace -->
+        <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Left/Center: Question Panel -->
+            <div class="lg:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-200/90 flex flex-col min-h-[520px]">
+                <!-- Question Header -->
+                <div class="px-5 sm:px-7 py-4 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <span id="q-number-badge" class="px-3 py-1 rounded-lg bg-indigo-600 text-white font-bold text-sm">Soal No. 1</span>
+                        <span id="q-category-badge" class="px-3 py-1 rounded-lg text-xs font-semibold bg-rose-100 text-rose-800">Kapasitas Kognitif</span>
+                    </div>
+                    <div class="text-xs text-slate-500 font-medium">
+                        Terjawab: <span id="answered-counter" class="font-bold text-slate-800">0</span> / 100
+                    </div>
+                </div>
+
+                <!-- Question Body -->
+                <div class="p-5 sm:p-7 flex-grow space-y-5">
+                    <!-- Optional Stimulus / Passage Box -->
+                    <div id="q-stimulus-box" class="hidden p-4 sm:p-5 rounded-xl bg-slate-50 border border-slate-200/90 text-slate-800 text-sm sm:text-[15px] leading-relaxed whitespace-pre-line">
+                    </div>
+
+                    <!-- Question Text -->
+                    <div id="q-text" class="text-slate-900 font-medium text-base sm:text-[17px] leading-relaxed">
+                        Memuat soal...
+                    </div>
+
+                    <!-- 5 Options -->
+                    <div id="q-options" class="space-y-3 pt-2">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
+
+                <!-- Question Footer Controls -->
+                <div class="px-5 sm:px-7 py-4 bg-slate-50/70 border-t border-slate-200/80 rounded-b-2xl flex flex-wrap items-center justify-between gap-3">
+                    <button id="btn-prev" onclick="prevQuestion()" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 disabled:opacity-40 disabled:pointer-events-none text-slate-700 font-semibold text-sm flex items-center gap-1.5 transition cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                        Sebelumnya
+                    </button>
+
+                    <button id="btn-flag" onclick="toggleFlag()" class="px-4 py-2.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-800 font-semibold text-sm flex items-center gap-2 transition cursor-pointer">
+                        <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                        <span id="btn-flag-text">Ragu-ragu</span>
+                    </button>
+
+                    <button id="btn-next" onclick="nextQuestion()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm flex items-center gap-1.5 shadow-sm transition cursor-pointer">
+                        <span id="btn-next-text">Selanjutnya</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: Number Navigation Grid (1-100) -->
+            <aside class="lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-200/90 p-5 sticky top-20">
+                <div class="flex items-center justify-between mb-3">
+                    <h3 class="font-bold text-slate-900 text-sm">Navigasi Nomor Soal</h3>
+                    <span class="text-xs text-slate-500">1 – 100</span>
+                </div>
+
+                <!-- Legend -->
+                <div class="grid grid-cols-3 gap-2 mb-4 pb-3 border-b border-slate-100 text-[11px] font-medium text-slate-600">
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-3.5 h-3.5 rounded bg-emerald-500 inline-block"></span> Dijawab
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-3.5 h-3.5 rounded bg-amber-400 inline-block"></span> Ragu-ragu
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300 inline-block"></span> Kosong
+                    </div>
+                </div>
+
+                <!-- Grouped Grids -->
+                <div class="space-y-4 max-h-[60vh] overflow-y-auto pr-1" id="nav-grid-container">
+                    <!-- Subtest 1 -->
+                    <div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-rose-700 mb-1.5">1. Kapasitas Kognitif (1–25)</div>
+                        <div id="grid-sub-0" class="grid grid-cols-5 gap-1.5"></div>
+                    </div>
+                    <!-- Subtest 2 -->
+                    <div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-amber-700 mb-1.5">2. Numerik (26–50)</div>
+                        <div id="grid-sub-1" class="grid grid-cols-5 gap-1.5"></div>
+                    </div>
+                    <!-- Subtest 3 -->
+                    <div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-yellow-700 mb-1.5">3. Analytical & Logical (51–75)</div>
+                        <div id="grid-sub-2" class="grid grid-cols-5 gap-1.5"></div>
+                    </div>
+                    <!-- Subtest 4 -->
+                    <div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-teal-700 mb-1.5">4. Bahasa Inggris (76–100)</div>
+                        <div id="grid-sub-3" class="grid grid-cols-5 gap-1.5"></div>
+                    </div>
+                </div>
+
+                <div class="mt-4 pt-3 border-t border-slate-100">
+                    <button onclick="openSubmitModal()" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider transition cursor-pointer">
+                        Selesai & Kumpulkan Tes
+                    </button>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- ==================== MODAL KONFIRMASI SELESAI ==================== -->
+    <div id="submit-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-lg">Kumpulkan Jawaban Tes?</h3>
+                    <p class="text-xs text-slate-500">Pastikan Anda telah memeriksa kembali jawaban Anda.</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/80 grid grid-cols-3 gap-2 text-center">
+                <div>
+                    <div id="modal-answered" class="text-xl font-extrabold text-emerald-600">0</div>
+                    <div class="text-[11px] font-medium text-slate-500">Terjawab</div>
+                </div>
+                <div>
+                    <div id="modal-flagged" class="text-xl font-extrabold text-amber-500">0</div>
+                    <div class="text-[11px] font-medium text-slate-500">Ragu-ragu</div>
+                </div>
+                <div>
+                    <div id="modal-unanswered" class="text-xl font-extrabold text-rose-600">100</div>
+                    <div class="text-[11px] font-medium text-slate-500">Belum Dijawab</div>
+                </div>
+            </div>
+
+            <p id="modal-warning-text" class="text-xs text-slate-600 leading-relaxed">
+                Setelah dikumpulkan, Anda tidak dapat mengubah jawaban dan sistem akan langsung menampilkan Laporan Diagnostik Pengkelasan UTBK.
+            </p>
+
+            <div class="flex items-center justify-end gap-2.5 pt-2">
+                <button onclick="closeSubmitModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold text-xs sm:text-sm transition cursor-pointer">
+                    Kembali Mengerjakan
+                </button>
+                <button onclick="finishExam()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+                    Ya, Kumpulkan Sekarang
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL KONFIRMASI RESET TES ==================== -->
+    <div id="reset-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-lg">Mulai Ulang Tes dari Awal?</h3>
+                    <p class="text-xs text-slate-500">Semua jawaban, tanda ragu-ragu, dan sisa waktu akan dihapus.</p>
+                </div>
+            </div>
+
+            <p class="text-xs text-slate-600 leading-relaxed">
+                Tindakan ini akan menghapus progres tersimpan di browser Anda dan mengembalikan Anda ke halaman registrasi awal.
+            </p>
+
+            <div class="flex items-center justify-end gap-2.5 pt-2">
+                <button onclick="closeResetModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold text-xs sm:text-sm transition cursor-pointer">
+                    Batal
+                </button>
+                <button onclick="confirmResetExam()" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+                    Ya, Reset & Mulai Baru
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== HALAMAN 3: HASIL & LAPORAN DIAGNOSTIK PENGKELASAN ==================== -->
+    <div id="result-screen" class="hidden flex-grow py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto space-y-6">
+            <!-- Action Bar (No Print) -->
+            <div class="no-print flex flex-wrap items-center justify-between gap-3 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
+                <div class="flex items-center gap-2 text-sm font-semibold text-slate-700">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                    Laporan Diagnostik Pengkelasan UTBK Siap
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="copyResultSummary()" id="btn-copy" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs flex items-center gap-1.5 transition cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path></svg>
+                        <span id="copy-btn-text">Salin Ringkasan Hasil</span>
+                    </button>
+                    <button onclick="window.print()" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs flex items-center gap-1.5 shadow-xs transition cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                        Cetak / Simpan PDF
+                    </button>
+                    <button onclick="toggleReviewSection()" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs flex items-center gap-1.5 transition cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        <span id="toggle-review-text">Lihat Pembahasan Lengkap</span>
+                    </button>
+                    <button onclick="openResetModal()" class="px-3.5 py-2 rounded-xl border border-rose-200 bg-rose-50 hover:bg-rose-100 text-rose-700 font-semibold text-xs flex items-center gap-1.5 transition cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                        Mulai Tes Baru
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Diagnostic Card -->
+            <div class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden print-shadow-none">
+                <!-- Top Header -->
+                <div class="bg-slate-900 text-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-widest text-indigo-300 mb-1">Hasil Asesmen Tes Bakat Skolastik (TBS)</div>
+                        <h1 id="res-student-name" class="text-2xl sm:text-3xl font-extrabold">Nama Peserta</h1>
+                        <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm text-slate-300">
+                            <span id="res-student-school">Asal Sekolah</span>
+                            <span>•</span>
+                            <span id="res-student-target">Target: Umum</span>
+                            <span>•</span>
+                            <span id="res-duration">Waktu Pengerjaan: 00 menit 00 detik</span>
+                        </div>
+                    </div>
+
+                    <!-- Score Summary Boxes -->
+                    <div class="flex items-center gap-3 shrink-0">
+                        <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl px-4 py-3 text-center">
+                            <div class="text-[11px] uppercase tracking-wider text-slate-300">Skor Komposit</div>
+                            <div id="res-weighted-score" class="text-2xl sm:text-3xl font-extrabold text-emerald-400">0.0</div>
+                            <div class="text-[10px] text-slate-400">Skala 0 – 100</div>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-xs border border-white/15 rounded-2xl px-4 py-3 text-center">
+                            <div class="text-[11px] uppercase tracking-wider text-slate-300">Estimasi Skala UTBK</div>
+                            <div id="res-utbk-score" class="text-2xl sm:text-3xl font-extrabold text-indigo-300">0</div>
+                            <div class="text-[10px] text-slate-400">Skala 200 – 1000</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diagnostic Profile Chart (Inspired by TBS 4-Component Visual) -->
+                <div class="p-6 sm:p-8 border-b border-slate-200">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                        <div>
+                            <h2 class="text-lg font-bold text-slate-900">Profil 4 Komponen Bakat Skolastik</h2>
+                            <p class="text-xs text-slate-500">Distribusi skor mentah (benar dari 25 soal) dan persentase penguasaan tiap dimensi.</p>
+                        </div>
+                        <div class="text-xs font-semibold text-slate-600 bg-slate-100 px-3 py-1.5 rounded-lg">
+                            Total Benar: <span id="res-total-correct" class="text-slate-900 font-bold">0</span> / 100 Soal
+                        </div>
+                    </div>
+
+                    <!-- Horizontal Bar Chart Container -->
+                    <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white">
+                        <!-- Scale Header -->
+                        <div class="grid grid-cols-12 bg-slate-50 border-b border-slate-200 text-[11px] font-semibold text-slate-500 py-2.5 px-4">
+                            <div class="col-span-4 sm:col-span-4">Komponen TBS</div>
+                            <div class="col-span-6 sm:col-span-6 flex justify-between px-1">
+                                <span>0%</span>
+                                <span>25%</span>
+                                <span>50%</span>
+                                <span>75%</span>
+                                <span>100%</span>
+                            </div>
+                            <div class="col-span-2 sm:col-span-2 text-right">Skor / Kategori</div>
+                        </div>
+
+                        <!-- Row 1: Kapasitas Kognitif (Soft Pink/Rose theme matching diagnostic aesthetic) -->
+                        <div class="grid grid-cols-12 items-center border-b border-slate-200 py-4 px-4 hover:bg-slate-50/50 transition">
+                            <div class="col-span-4 pr-3">
+                                <div class="font-bold text-slate-800 text-xs sm:text-sm">Kapasitas Kognitif</div>
+                                <div class="text-[11px] text-slate-400 hidden sm:block">Bobot: 25% • PU & PBM</div>
+                            </div>
+                            <div class="col-span-6 pr-3">
+                                <div class="w-full h-9 bg-slate-100 rounded-lg relative overflow-hidden flex items-center">
+                                    <div id="bar-0" class="h-full bg-rose-200 border-r-2 border-rose-500 transition-all duration-700 flex items-center justify-end pr-2" style="width: 0%">
+                                        <span id="bar-pct-0" class="text-xs font-bold text-rose-900">0%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-2 text-right">
+                                <div id="score-0" class="font-bold text-slate-900 text-xs sm:text-sm">0/25</div>
+                                <span id="cat-0" class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">Rendah</span>
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Numerik (Soft Peach/Orange theme) -->
+                        <div class="grid grid-cols-12 items-center border-b border-slate-200 py-4 px-4 hover:bg-slate-50/50 transition">
+                            <div class="col-span-4 pr-3">
+                                <div class="font-bold text-slate-800 text-xs sm:text-sm">Numerik</div>
+                                <div class="text-[11px] text-slate-400 hidden sm:block">Bobot: 30% • PK & PM</div>
+                            </div>
+                            <div class="col-span-6 pr-3">
+                                <div class="w-full h-9 bg-slate-100 rounded-lg relative overflow-hidden flex items-center">
+                                    <div id="bar-1" class="h-full bg-orange-200 border-r-2 border-orange-500 transition-all duration-700 flex items-center justify-end pr-2" style="width: 0%">
+                                        <span id="bar-pct-1" class="text-xs font-bold text-orange-900">0%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-2 text-right">
+                                <div id="score-1" class="font-bold text-slate-900 text-xs sm:text-sm">0/25</div>
+                                <span id="cat-1" class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">Rendah</span>
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Analytical & Logical Reasoning (Soft Warm Yellow theme) -->
+                        <div class="grid grid-cols-12 items-center border-b border-slate-200 py-4 px-4 hover:bg-slate-50/50 transition">
+                            <div class="col-span-4 pr-3">
+                                <div class="font-bold text-slate-800 text-xs sm:text-sm">Analytical & Logical Reasoning</div>
+                                <div class="text-[11px] text-slate-400 hidden sm:block">Bobot: 30% • PU & PPU</div>
+                            </div>
+                            <div class="col-span-6 pr-3">
+                                <div class="w-full h-9 bg-slate-100 rounded-lg relative overflow-hidden flex items-center">
+                                    <div id="bar-2" class="h-full bg-amber-200 border-r-2 border-amber-500 transition-all duration-700 flex items-center justify-end pr-2" style="width: 0%">
+                                        <span id="bar-pct-2" class="text-xs font-bold text-amber-900">0%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-2 text-right">
+                                <div id="score-2" class="font-bold text-slate-900 text-xs sm:text-sm">0/25</div>
+                                <span id="cat-2" class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">Rendah</span>
+                            </div>
+                        </div>
+
+                        <!-- Row 4: Bahasa Inggris (Soft Teal/Mint theme) -->
+                        <div class="grid grid-cols-12 items-center py-4 px-4 hover:bg-slate-50/50 transition">
+                            <div class="col-span-4 pr-3">
+                                <div class="font-bold text-slate-800 text-xs sm:text-sm">Bahasa Inggris</div>
+                                <div class="text-[11px] text-slate-400 hidden sm:block">Bobot: 15% • Literasi B. Inggris</div>
+                            </div>
+                            <div class="col-span-6 pr-3">
+                                <div class="w-full h-9 bg-slate-100 rounded-lg relative overflow-hidden flex items-center">
+                                    <div id="bar-3" class="h-full bg-teal-200 border-r-2 border-teal-500 transition-all duration-700 flex items-center justify-end pr-2" style="width: 0%">
+                                        <span id="bar-pct-3" class="text-xs font-bold text-teal-900">0%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-2 text-right">
+                                <div id="score-3" class="font-bold text-slate-900 text-xs sm:text-sm">0/25</div>
+                                <span id="cat-3" class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">Rendah</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Automatic Class Placement & Cluster Analysis -->
+                <div class="p-6 sm:p-8 bg-slate-50/60 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Placement Tier -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-2xs space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Rekomendasi Penempatan Kelas</span>
+                            <span id="tier-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-indigo-100 text-indigo-800">Tiering</span>
+                        </div>
+                        <h3 id="tier-title" class="text-xl font-extrabold text-slate-900">Kelas Reguler / Penguatan Konsep</h3>
+                        <p id="tier-desc" class="text-sm text-slate-600 leading-relaxed">
+                            Deskripsi penempatan kelas berdasarkan skor terbobot siswa.
+                        </p>
+                        <div class="pt-2 border-t border-slate-100 text-xs text-slate-500">
+                            <strong>Formula Skor Komposit:</strong> 30% Analitis + 30% Numerik + 25% Kognitif + 15% Bahasa Inggris.
+                        </div>
+                    </div>
+
+                    <!-- Dominant Strength Cluster & Subtest Focus -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-2xs space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Klaster Kekuatan & Strategi Belajar</span>
+                            <span id="cluster-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-teal-100 text-teal-800">Profil</span>
+                        </div>
+                        <h3 id="cluster-title" class="text-xl font-extrabold text-slate-900">Klaster Seimbang</h3>
+                        <p id="cluster-desc" class="text-sm text-slate-600 leading-relaxed">
+                            Analisis kekuatan dominan siswa.
+                        </p>
+                        <div class="pt-2 border-t border-slate-100">
+                            <div class="text-xs font-bold text-slate-700 mb-1">Prioritas Pendampingan Subtes UTBK:</div>
+                            <div id="utbk-focus-tags" class="flex flex-wrap gap-1.5">
+                                <!-- Tags injected by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== PEMBAHASAN LENGKAP (1-100) ==================== -->
+            <div id="review-section" class="hidden bg-white rounded-3xl shadow-md border border-slate-200 p-6 sm:p-8 space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
+                    <div>
+                        <h2 class="text-xl font-extrabold text-slate-900">Pembahasan & Kunci Jawaban Lengkap (1–100)</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">Tinjau jawaban Anda dibandingkan dengan kunci jawaban dan penjelasan setiap soal.</p>
+                    </div>
+                    <!-- Filter Pills -->
+                    <div class="flex flex-wrap gap-1.5 no-print">
+                        <button onclick="filterReview('all')" id="rev-filter-all" class="rev-filter px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white cursor-pointer">Semua (100)</button>
+                        <button onclick="filterReview('wrong')" id="rev-filter-wrong" class="rev-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">Salah / Kosong</button>
+                        <button onclick="filterReview('0')" id="rev-filter-0" class="rev-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">Kognitif</button>
+                        <button onclick="filterReview('1')" id="rev-filter-1" class="rev-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">Numerik</button>
+                        <button onclick="filterReview('2')" id="rev-filter-2" class="rev-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">Analitis</button>
+                        <button onclick="filterReview('3')" id="rev-filter-3" class="rev-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">B. Inggris</button>
+                    </div>
+                </div>
+
+                <div id="review-list" class="space-y-4">
+                    <!-- Review cards injected by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification (Replaces alert) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg text-xs font-semibold flex items-center gap-2">
+        <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+        <span id="toast-message">Berhasil disalin ke clipboard!</span>
+    </div>
+
+
+    <script defer src="js/config.js"></script>
+    <script defer src="js/questions.js"></script>
+    <script defer src="js/app.js"></script>
+</body>
+</html>
